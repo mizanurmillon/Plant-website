@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-jost: "Jost", sans-serif;
+  --font-lobstar: "Lobster", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+
+  --text-tiny: 0.625rem;
+  --text-tiny--line-height: 1.5rem;
+}
+
+body {
+  @apply bg-green-950 text-white font-jost tracking-wide;
+}
+
+h1 {
+  @apply text-2xl md:text-3xl lg:text-4xl;
+}
+
+h2 {
+  @apply text-2xl md:text-3xl lg:text-4xl font-bold;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.popular__cart img {
+  @apply transition-all duration-500;
+}
+
+/* active */
+.active {
+  @apply text-yellow-500;
+}
+
+.popular__cart:hover img {
+  @apply -top-8;
+}
+
+.swiper-pagination-bullet {
+  @apply bg-green-500 w-3 h-3;
+}
+.ani1 {
+  animation: float 3s ease-in-out infinite;
+}
+
+.ani2 {
+  animation: spinSlow 10s linear infinite;
+}
+
+.ani3 {
+  animation: scaleUp 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.15);
+  }
+}
+
+@keyframes spinSlow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
